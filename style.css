@@ -1,0 +1,364 @@
+ 
+/* Import Inter Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(0, 0%, 0%);
+}
+
+/* Reusable Colors */
+:root {
+  --white: hsl(0, 0%, 100%);
+  --blue-200: hsl(224, 100%, 95%);
+  --blue-400: hsl(220, 100%, 64%);
+  --blue-600: hsl(228, 100%, 60%);
+  --blue-700: hsl(228, 99%, 58%);
+  --overlay: rgba(0, 0, 0, 0.25);
+}
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Menu Button */
+.menu-toggle {
+  border: none;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+/* Navigation Menu */
+.menu-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background-color: hsl(224, 100%, 95%);
+}
+
+/* Navigation Links */
+.menu-panel a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* Hero Section */
+.hero {
+  padding: 70px 24px;
+  text-align: center;
+}
+
+/* Tagline */
+.tagline {
+  color: hsl(228, 100%, 60%);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+/* Main Heading */
+.hero h1 {
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+/* Description */
+.description {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+/* Statistics Section */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px 24px;
+}
+
+/* Statistics Cards */
+.stat-card {
+  background-color: hsl(224, 100%, 95%);
+  padding: 28px 20px;
+  border-radius: 12px;
+}
+
+/* Numbers */
+.stat-card h2 {
+  font-size: 36px;
+  font-weight: 500;
+  color: hsl(228, 100%, 60%);
+  margin-bottom: 12px;
+}
+
+/* Card Headings */
+.stat-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Card Descriptions */
+.stat-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+}
+/* Footer */
+.footer {
+  background-color: hsl(228, 99%, 58%);
+  color: white;
+  padding: 40px 24px;
+  margin-top: 40px;
+}
+
+/* Footer Heading */
+.footer h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Footer Text */
+.footer-bottom p {
+  font-size: 14px;
+}
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+  /* Hero */
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  /* Statistics */
+  .stats {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+  }
+
+  .stat-card h2 {
+    font-size: 32px;
+  }
+
+  /* Footer */
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+}
+/* Hide menu by default */
+.menu-panel {
+  display: none;
+}
+
+/* Show menu when active */
+.menu-panel.active {
+  display: flex;
+}/* Desktop Layout */
+@media (min-width: 768px) {
+
+  /* Header */
+  .header {
+    padding: 30px 80px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 100px 80px;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+    max-width: 800px;
+    margin: 0 auto 24px;
+  }
+
+  .description {
+    max-width: 650px;
+  }
+
+  /* Statistics */
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 50px 80px;
+  }
+
+  .stat-card {
+    padding: 35px 25px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 50px 80px;
+  }
+
+}/* Statistics Card Hover */
+.stat-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Link Hover */
+.menu-panel a {
+  transition: color 0.3s ease;
+}
+
+.menu-panel a:hover {
+  color: hsl(228, 100%, 60%);
+}
+
+/* Menu Button Hover */
+.menu-toggle:hover {
+  color: hsl(228, 100%, 60%);
+}/* Global Layout Improvements */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Remove default link styling */
+a {
+  color: inherit;
+}
+
+/* Better button interaction */
+button {
+  font-family: inherit;
+}
+
+/* Selection color */
+::selection {
+  background-color: hsl(220, 100%, 64%);
+  color: white;
+}
+
+/* Accessibility: keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid hsl(228, 100%, 60%);
+  outline-offset: 4px;
+}/* Donate Section */
+.donate {
+  text-align: center;
+  padding: 70px 24px;
+  background-color: hsl(224, 100%, 95%);
+}
+
+.donate h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.donate p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* Donate Button */
+.donate a {
+  display: inline-block;
+  background-color: hsl(228, 100%, 60%);
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.donate a:hover {
+  background-color: hsl(228, 99%, 58%);
+}/* Mobile Menu Overlay */
+@media (max-width: 767px) {
+
+  .menu-panel {
+    position: absolute;
+    top: 75px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+  }
+
+  .menu-panel.active {
+    display: flex;
+  }
+
+}/* Sticky Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: hsl(0, 0%, 100%);
+}/* Page Entrance Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero,
+.stats,
+.donate,
+.footer {
+  animation: fadeIn 0.8s ease both;
+}
